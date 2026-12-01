@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-18",
+  "as_of": "2026-12-01",
   "note": "Readings as served by Palanor's public API (latest vintage) on as_of. Each series keeps its source's licence; see DATA-LICENSES.md.",
   "series": [
     {
@@ -179,8 +179,8 @@
       "license_class": "public_domain",
       "agency_series": "BEA NIPA Table 2.8.4 (FRED PCEPI)",
       "first": "2005-01-01",
-      "last": "2026-09-01",
-      "n": 261
+      "last": "2026-10-01",
+      "n": 262
     },
     {
       "id": "fred_pcepilfe",
@@ -197,8 +197,8 @@
       "license_class": "public_domain",
       "agency_series": "BEA NIPA Table 2.8.4 (FRED PCEPILFE)",
       "first": "2005-01-01",
-      "last": "2026-09-01",
-      "n": 261
+      "last": "2026-10-01",
+      "n": 262
     },
     {
       "id": "fred_savings_rate",
@@ -215,8 +215,8 @@
       "license_class": "public_domain",
       "agency_series": "BEA NIPA Table 2.1 (FRED PSAVERT)",
       "first": "2005-01-01",
-      "last": "2026-09-01",
-      "n": 261
+      "last": "2026-10-01",
+      "n": 262
     },
     {
       "id": "auto-sales",
@@ -269,8 +269,8 @@
       "license_class": "public_domain",
       "agency_series": "Census New Residential Construction (FRED HOUST)",
       "first": "2005-01-01",
-      "last": "2026-09-01",
-      "n": 261
+      "last": "2026-10-01",
+      "n": 262
     },
     {
       "id": "permits",
@@ -287,8 +287,8 @@
       "license_class": "public_domain",
       "agency_series": "Census New Residential Construction (FRED PERMIT)",
       "first": "2005-01-01",
-      "last": "2026-09-01",
-      "n": 261
+      "last": "2026-10-01",
+      "n": 262
     },
     {
       "id": "retail-sales",
@@ -341,8 +341,8 @@
       "license_class": "public_domain",
       "agency_series": "Census M3 (FRED DGORDER)",
       "first": "2005-01-01",
-      "last": "2026-09-01",
-      "n": 261
+      "last": "2026-10-01",
+      "n": 262
     },
     {
       "id": "fred_jobless",
@@ -359,8 +359,8 @@
       "license_class": "public_domain",
       "agency_series": "DOL ETA 539 (FRED ICSA)",
       "first": "2005-01-01",
-      "last": "2026-11-07",
-      "n": 1141
+      "last": "2026-11-21",
+      "n": 1143
     },
     {
       "id": "continued-claims",
@@ -377,8 +377,8 @@
       "license_class": "public_domain",
       "agency_series": "DOL ETA 539 (FRED CCSA)",
       "first": "2005-01-01",
-      "last": "2026-10-31",
-      "n": 1140
+      "last": "2026-11-14",
+      "n": 1142
     },
     {
       "id": "fred_gas_price_regular",
@@ -395,8 +395,8 @@
       "license_class": "public_domain",
       "agency_series": "EIA EMM_EPMR_PTE_NUS_DPG (FRED GASREGW)",
       "first": "2005-01-03",
-      "last": "2026-11-16",
-      "n": 1142
+      "last": "2026-11-23",
+      "n": 1143
     },
     {
       "id": "rates.ust.par.10y",
@@ -413,8 +413,8 @@
       "license_class": "public_domain",
       "agency_series": "Treasury Daily Par Yield Curve, 10 Yr",
       "first": "2005-01-03",
-      "last": "2026-11-17",
-      "n": 5473
+      "last": "2026-11-30",
+      "n": 5481
     },
     {
       "id": "rates.ust.par.2y",
@@ -431,8 +431,8 @@
       "license_class": "public_domain",
       "agency_series": "Treasury Daily Par Yield Curve, 2 Yr",
       "first": "2005-01-03",
-      "last": "2026-11-17",
-      "n": 5473
+      "last": "2026-11-30",
+      "n": 5481
     },
     {
       "id": "rates.ust.par.3m",
@@ -449,8 +449,8 @@
       "license_class": "public_domain",
       "agency_series": "Treasury Daily Par Yield Curve, 3 Mo",
       "first": "2005-01-03",
-      "last": "2026-11-17",
-      "n": 5470
+      "last": "2026-11-30",
+      "n": 5478
     },
     {
       "id": "rates.spread_2y10y",
@@ -467,8 +467,8 @@
       "license_class": "public_domain",
       "agency_series": "Treasury Daily Par Yield Curve, 10 Yr − 2 Yr",
       "first": "2005-01-03",
-      "last": "2026-11-17",
-      "n": 5473
+      "last": "2026-11-30",
+      "n": 5481
     },
     {
       "id": "rates.spread_3m10y",
@@ -485,8 +485,8 @@
       "license_class": "public_domain",
       "agency_series": "Treasury Daily Par Yield Curve, 10 Yr − 3 Mo",
       "first": "2005-01-03",
-      "last": "2026-11-17",
-      "n": 5470
+      "last": "2026-11-30",
+      "n": 5478
     }
   ]
 }
