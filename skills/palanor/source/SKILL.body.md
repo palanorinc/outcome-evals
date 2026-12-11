@@ -18,6 +18,23 @@ licence, and the server doesn't serve them. Not for anyone's organization data, 
 
 <!--SETUP-->
 
+## Start from the job
+
+Four tools answer a whole question in one call. Reach for them first:
+
+| The user wants | Call |
+|---|---|
+| What moved or changed (economy, market-side series, Palanor indices, Currents, one company, a watchlist) | `palanor_what_moved(scope="economy", window="week")` |
+| A company as a whole (guidance, KPIs, risk factors, insiders, 8-Ks, contracts, lobbying, hiring) | `palanor_company_brief(company="Dollar General")` |
+| Two to eight series side by side | `palanor_compare(series=["fred_unemployment", "canada.lfs.unemployment_rate"])` |
+| A name, phrase, ticker, CIK or LEI turned into the right slug or company | `palanor_resolve(q="core inflation")` |
+
+Every Palanor result carries `summary` (one sentence written by code from the result), `as_of`, `cite_as` (the
+credit line to show), `links` (the Palanor page) and `next` (suggested follow-up calls). Lead with the summary, show
+the `cite_as` line with every number you use, and take the follow-up calls from `next`. Long lists come brief; pass
+`detail="full"` only when you need every row. `withheld` names anything left out on purpose (`market_price`,
+`licence`, `org_scope`, `tier`).
+
 ## Which tool
 
 | The user wants | Call |
@@ -33,8 +50,8 @@ licence, and the server doesn't serve them. Not for anyone's organization data, 
 | A live chart on a web page | `palanor_get_embed_code(signal="rates.spread_2y10y", range="5y")` |
 | A projection (Pro or Enterprise key) | `palanor_get_foresight(slug="fred_unemployment")` |
 
-Never guess a slug. Take it from `palanor_search_signals` or `palanor_list_signals`; a guessed slug usually
-returns "not found". For company filings, ownership, trackers, the release calendar and the rest, read the server's
+Never guess a slug. Take it from `palanor_resolve`, `palanor_search_signals` or `palanor_list_signals`; a guessed
+slug usually returns "not found". For company filings, ownership, trackers, the release calendar and the rest, read the server's
 own tool list; [references/tools.md](references/tools.md) has every argument for the tools above.
 
 ## Answering a question about a series
@@ -79,11 +96,11 @@ Every signal, observation, index and Current result has a `provenance` block:
  "attribution": "Source: U.S. Treasury, Bureau of the Fiscal Service", "redistributable": true}
 ```
 
-When you quote a value, print a source line built from it, and link the Palanor page when the result has one
-(`url` or `page_url`):
+When you quote a value, print its source line. Every result carries one ready to use, `cite_as`:
 
-> Source: U.S. Treasury, Bureau of the Fiscal Service (public domain), via Palanor
-> ([palanor.com/signals/rates.spread_2y10y](https://palanor.com/signals/rates.spread_2y10y)).
+> Source: U.S. Treasury, Bureau of the Fiscal Service · via Palanor, https://palanor.com/library/rates.spread_2y10y
+
+Without `cite_as`, build the line from `provenance` and link the Palanor page (`links.page`, `url` or `page_url`).
 
 - Use `provenance.attribution` as written. If it is empty, write "Source: " plus `provenance.publisher`.
 - Name the licence from `license_name`, and link `license_url` when the user will republish the data.
@@ -133,7 +150,10 @@ When that happens:
   you only need the latest values.
 - Tools marked "Requires a Pro or Enterprise key" in their description return an error on a Free key. Say what
   the user would need instead of retrying.
-- The server only reads. It has no access to anyone's organization, scenarios or Palanor's Numen agent, and it
-  never changes an account. Don't claim it can.
+- With an API key the server reads public data only. A person who connects with their Palanor account may pick
+  their organization, and then `palanor_org_*` tools read it, read-only. The server never changes an account and
+  never calls Palanor's Numen agent.
+- Palanor makes no claim that any reading predicts market returns; `palanor_compare`'s "moved_first" is an
+  association in past data, not a forecast.
 
 Worked examples with the exact calls: [references/examples.md](references/examples.md).
