@@ -36,7 +36,7 @@ news outlets); quote those as references with their own links, not as Palanor da
 One series:
 
 > Source: U.S. Bureau of Labor Statistics (public domain), via Palanor
-> ([palanor.com/signals/fred_unemployment](https://palanor.com/signals/fred_unemployment)).
+> ([palanor.com/library/fred_unemployment](https://palanor.com/library/fred_unemployment)).
 
 An openly licensed series that will be republished:
 

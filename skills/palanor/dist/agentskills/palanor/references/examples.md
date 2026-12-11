@@ -17,7 +17,7 @@ Answer:
 
 > The 10-year minus 2-year Treasury spread was 0.30 percentage points on Nov 17, 2026, down 0.16 points over the 90 days to that date. That sits at the 28th percentile of Palanor's record, which starts in January 1990; the record low was -1.08 on Jul 3, 2023.
 >
-> Source: U.S. Treasury, Bureau of the Fiscal Service (public domain), via Palanor (palanor.com/signals/rates.spread_2y10y).
+> Source: U.S. Treasury, Bureau of the Fiscal Service (public domain), via Palanor (palanor.com/library/rates.spread_2y10y).
 
 ## 2. "How has U.S. unemployment moved, quarter by quarter, since the start of 2025?"
 

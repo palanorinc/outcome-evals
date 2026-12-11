@@ -1,11 +1,11 @@
 {
   "_about": "The one source for every variant of the Palanor skill. build.py renders dist/ from this file, SKILL.body.md, references/ and flows.json; check.py fails CI when dist/ drifts or a tool name or argument is not on the live server.",
   "name": "palanor",
-  "description": "Sourced economic data, indices and charts from Palanor MCP. Finds a U.S. or world data series (rates, the yield curve, jobs, inflation, energy, housing, trade), says where it stands in its own record with dated changes, reads Palanor Custom Indices and Currents, makes a chart or embed, and cites the source and licence from each result's provenance block. Use when the user asks about economic or market data, a Palanor index or Current, or wants a chart of public data with its source.",
+  "description": "Sourced economic, market and company data, indices and charts from Palanor MCP. Answers what moved, briefs a company, compares series, finds a U.S. or world data series (rates, the yield curve, jobs, inflation, energy, housing, trade), says where it stands in its own record with dated changes, reads Palanor Custom Indices and Currents, makes a chart or embed, and cites each result's cite_as line. Use when the user asks about economic or market data, a company's filings, a Palanor index or Current, or wants a chart of public data with its source.",
   "license": "MIT",
   "compatibility": "Needs the Palanor MCP server (https://mcp.palanor.com, Streamable HTTP) connected in the agent, signed in with a Palanor account or a Palanor API key sent as an Authorization: Bearer header (free key: https://palanor.com/developers/keys). Needs network access.",
   "metadata": {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "author": "Palanor, Inc.",
     "homepage": "https://palanor.com/mcp",
     "repository": "https://github.com/palanorinc/outcome-evals/tree/main/skills/palanor",
@@ -14,6 +14,10 @@
   "server": "https://mcp.palanor.com",
   "keys_url": "https://palanor.com/developers/keys",
   "tools_taught": [
+    "palanor_compare",
+    "palanor_company_brief",
+    "palanor_what_moved",
+    "palanor_resolve",
     "palanor_search_signals",
     "palanor_list_signals",
     "palanor_get_signal",
