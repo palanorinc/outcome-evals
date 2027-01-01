@@ -248,8 +248,8 @@ retail-sales,2025-06-01,691883
 retail-sales,2025-07-01,698280
 retail-sales,2025-08-01,700407
 retail-sales,2025-09-01,700614
-retail-sales,2025-10-01,700427
-retail-sales,2025-11-01,705453
+retail-sales,2025-10-01,700408
+retail-sales,2025-11-01,704706
 retail-sales,2025-12-01,706264
 retail-sales,2026-01-01,701860
 retail-sales,2026-02-01,707959
@@ -259,5 +259,6 @@ retail-sales,2026-05-01,731415
 retail-sales,2026-06-01,732898
 retail-sales,2026-07-01,729915
 retail-sales,2026-08-01,740502
-retail-sales,2026-09-01,746637
-retail-sales,2026-10-01,748220
+retail-sales,2026-09-01,746553
+retail-sales,2026-10-01,748693
+retail-sales,2026-11-01,748738

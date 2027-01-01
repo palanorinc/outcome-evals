@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-01",
+  "as_of": "2027-01-01",
   "note": "Readings as served by Palanor's public API (latest vintage) on as_of. Each series keeps its source's licence; see DATA-LICENSES.md.",
   "series": [
     {
@@ -17,8 +17,8 @@
       "license_class": "public_domain",
       "agency_series": "BLS CUSR0000SA0 (FRED CPIAUCSL)",
       "first": "2005-01-01",
-      "last": "2026-10-01",
-      "n": 261
+      "last": "2026-11-01",
+      "n": 262
     },
     {
       "id": "fred_core_cpi",
@@ -35,8 +35,8 @@
       "license_class": "public_domain",
       "agency_series": "BLS CUSR0000SA0L1E (FRED CPILFESL)",
       "first": "2005-01-01",
-      "last": "2026-10-01",
-      "n": 261
+      "last": "2026-11-01",
+      "n": 262
     },
     {
       "id": "fred_ppi",
@@ -53,8 +53,8 @@
       "license_class": "public_domain",
       "agency_series": "BLS WPU00000000 (FRED PPIACO)",
       "first": "2005-01-01",
-      "last": "2026-10-01",
-      "n": 262
+      "last": "2026-11-01",
+      "n": 263
     },
     {
       "id": "fred_unemployment",
@@ -71,8 +71,8 @@
       "license_class": "public_domain",
       "agency_series": "BLS LNS14000000 (FRED UNRATE)",
       "first": "2005-01-01",
-      "last": "2026-10-01",
-      "n": 261
+      "last": "2026-11-01",
+      "n": 262
     },
     {
       "id": "fred_u6_underemployment",
@@ -89,8 +89,8 @@
       "license_class": "public_domain",
       "agency_series": "BLS LNS13327709 (FRED U6RATE)",
       "first": "2005-01-01",
-      "last": "2026-10-01",
-      "n": 261
+      "last": "2026-11-01",
+      "n": 262
     },
     {
       "id": "fred_lfpr",
@@ -107,8 +107,8 @@
       "license_class": "public_domain",
       "agency_series": "BLS LNS11300000 (FRED CIVPART)",
       "first": "2005-01-01",
-      "last": "2026-10-01",
-      "n": 261
+      "last": "2026-11-01",
+      "n": 262
     },
     {
       "id": "fred_nfp",
@@ -125,8 +125,8 @@
       "license_class": "public_domain",
       "agency_series": "BLS CES0000000001 (FRED PAYEMS)",
       "first": "2005-01-01",
-      "last": "2026-10-01",
-      "n": 262
+      "last": "2026-11-01",
+      "n": 263
     },
     {
       "id": "avg-hrly-earn",
@@ -143,8 +143,8 @@
       "license_class": "public_domain",
       "agency_series": "BLS CES0500000003",
       "first": "2006-03-01",
-      "last": "2026-10-01",
-      "n": 248
+      "last": "2026-11-01",
+      "n": 249
     },
     {
       "id": "fred_jolts",
@@ -161,8 +161,8 @@
       "license_class": "public_domain",
       "agency_series": "BLS JTS000000000000000JOL (FRED JTSJOL)",
       "first": "2005-01-01",
-      "last": "2026-09-01",
-      "n": 261
+      "last": "2026-10-01",
+      "n": 262
     },
     {
       "id": "fred_pce_deflator",
@@ -179,8 +179,8 @@
       "license_class": "public_domain",
       "agency_series": "BEA NIPA Table 2.8.4 (FRED PCEPI)",
       "first": "2005-01-01",
-      "last": "2026-10-01",
-      "n": 262
+      "last": "2026-11-01",
+      "n": 263
     },
     {
       "id": "fred_pcepilfe",
@@ -197,8 +197,8 @@
       "license_class": "public_domain",
       "agency_series": "BEA NIPA Table 2.8.4 (FRED PCEPILFE)",
       "first": "2005-01-01",
-      "last": "2026-10-01",
-      "n": 262
+      "last": "2026-11-01",
+      "n": 263
     },
     {
       "id": "fred_savings_rate",
@@ -215,8 +215,8 @@
       "license_class": "public_domain",
       "agency_series": "BEA NIPA Table 2.1 (FRED PSAVERT)",
       "first": "2005-01-01",
-      "last": "2026-10-01",
-      "n": 262
+      "last": "2026-11-01",
+      "n": 263
     },
     {
       "id": "auto-sales",
@@ -233,8 +233,8 @@
       "license_class": "public_domain",
       "agency_series": "BEA (FRED TOTALSA)",
       "first": "2005-01-01",
-      "last": "2026-10-01",
-      "n": 262
+      "last": "2026-11-01",
+      "n": 263
     },
     {
       "id": "fred_gdp",
@@ -269,8 +269,8 @@
       "license_class": "public_domain",
       "agency_series": "Census New Residential Construction (FRED HOUST)",
       "first": "2005-01-01",
-      "last": "2026-10-01",
-      "n": 262
+      "last": "2026-11-01",
+      "n": 263
     },
     {
       "id": "permits",
@@ -287,8 +287,8 @@
       "license_class": "public_domain",
       "agency_series": "Census New Residential Construction (FRED PERMIT)",
       "first": "2005-01-01",
-      "last": "2026-10-01",
-      "n": 262
+      "last": "2026-11-01",
+      "n": 263
     },
     {
       "id": "retail-sales",
@@ -305,8 +305,8 @@
       "license_class": "public_domain",
       "agency_series": "Census Advance Monthly Retail Trade (FRED RSAFS)",
       "first": "2005-01-01",
-      "last": "2026-10-01",
-      "n": 262
+      "last": "2026-11-01",
+      "n": 263
     },
     {
       "id": "construction",
@@ -323,8 +323,8 @@
       "license_class": "public_domain",
       "agency_series": "Census Construction Spending (FRED TTLCONS)",
       "first": "2005-01-01",
-      "last": "2026-09-01",
-      "n": 261
+      "last": "2026-10-01",
+      "n": 262
     },
     {
       "id": "fred_durable_goods_new_orders",
@@ -341,8 +341,8 @@
       "license_class": "public_domain",
       "agency_series": "Census M3 (FRED DGORDER)",
       "first": "2005-01-01",
-      "last": "2026-10-01",
-      "n": 262
+      "last": "2026-11-01",
+      "n": 263
     },
     {
       "id": "fred_jobless",
@@ -359,8 +359,8 @@
       "license_class": "public_domain",
       "agency_series": "DOL ETA 539 (FRED ICSA)",
       "first": "2005-01-01",
-      "last": "2026-11-21",
-      "n": 1143
+      "last": "2026-12-26",
+      "n": 1148
     },
     {
       "id": "continued-claims",
@@ -377,8 +377,8 @@
       "license_class": "public_domain",
       "agency_series": "DOL ETA 539 (FRED CCSA)",
       "first": "2005-01-01",
-      "last": "2026-11-14",
-      "n": 1142
+      "last": "2026-12-19",
+      "n": 1147
     },
     {
       "id": "fred_gas_price_regular",
@@ -395,8 +395,8 @@
       "license_class": "public_domain",
       "agency_series": "EIA EMM_EPMR_PTE_NUS_DPG (FRED GASREGW)",
       "first": "2005-01-03",
-      "last": "2026-11-23",
-      "n": 1143
+      "last": "2026-12-28",
+      "n": 1148
     },
     {
       "id": "rates.ust.par.10y",
@@ -413,8 +413,8 @@
       "license_class": "public_domain",
       "agency_series": "Treasury Daily Par Yield Curve, 10 Yr",
       "first": "2005-01-03",
-      "last": "2026-11-30",
-      "n": 5481
+      "last": "2026-12-31",
+      "n": 5503
     },
     {
       "id": "rates.ust.par.2y",
@@ -431,8 +431,8 @@
       "license_class": "public_domain",
       "agency_series": "Treasury Daily Par Yield Curve, 2 Yr",
       "first": "2005-01-03",
-      "last": "2026-11-30",
-      "n": 5481
+      "last": "2026-12-31",
+      "n": 5503
     },
     {
       "id": "rates.ust.par.3m",
@@ -449,8 +449,8 @@
       "license_class": "public_domain",
       "agency_series": "Treasury Daily Par Yield Curve, 3 Mo",
       "first": "2005-01-03",
-      "last": "2026-11-30",
-      "n": 5478
+      "last": "2026-12-31",
+      "n": 5500
     },
     {
       "id": "rates.spread_2y10y",
@@ -467,8 +467,8 @@
       "license_class": "public_domain",
       "agency_series": "Treasury Daily Par Yield Curve, 10 Yr − 2 Yr",
       "first": "2005-01-03",
-      "last": "2026-11-30",
-      "n": 5481
+      "last": "2026-12-31",
+      "n": 5503
     },
     {
       "id": "rates.spread_3m10y",
@@ -485,8 +485,8 @@
       "license_class": "public_domain",
       "agency_series": "Treasury Daily Par Yield Curve, 10 Yr − 3 Mo",
       "first": "2005-01-03",
-      "last": "2026-11-30",
-      "n": 5478
+      "last": "2026-12-31",
+      "n": 5500
     }
   ]
 }
